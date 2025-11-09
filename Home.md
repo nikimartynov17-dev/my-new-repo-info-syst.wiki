@@ -7,6 +7,8 @@ Welcome to the my-new-repo-info-syst wiki!
 
 _**Какой-нибудь**_ **текст** надо вставить
 
+Есть еще [вторая страница](Second-page)
+
 Список
 * раз
 * два
